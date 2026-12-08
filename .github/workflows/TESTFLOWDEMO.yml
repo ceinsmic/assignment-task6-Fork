@@ -1,7 +1,5 @@
 name: deployment
-on: 
-  release:
-    types: published
+on: [push]
 
 jobs:
   ondeploy:
