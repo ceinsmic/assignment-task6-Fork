@@ -1,5 +1,5 @@
 name: Testhere
-on: workflow_run
+on: [push]
 jobs:
   test:
     runs-on: ubuntu-latest
