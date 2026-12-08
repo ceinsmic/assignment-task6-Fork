@@ -1,0 +1,12 @@
+name: Testhere
+on: workflow_run
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      -  run: echo "TEST"
+      -  run: echo "BOOP"
+      -  run: echo "this is ${{github.repository}}"
+      
+      
+    
