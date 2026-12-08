@@ -7,6 +7,23 @@ jobs:
     permissions: write-all
 
     steps:
-      - run: ECHO "THIS IS RUNNING"
-      
+      - run: echo "THIS IS RUNNING"
+      - name: checkout repo
+        uses: actions/checkout@v4
+      - name: get node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 18
+          cache: npm
+      - name: getjava
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - name: install android
+        uses: android-actions/setup-android@v3
+      - name: install gradle
+        uses: actions/setup-gradle@v4
+      - name: install depo
+        run: npm install
     
